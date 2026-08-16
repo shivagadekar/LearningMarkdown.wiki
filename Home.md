@@ -23,3 +23,5 @@ In this section provide a brief summary of the conceptual information you plan t
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic
 ### Example
 In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept ._
+
+<image src="\Screenshot (1).png">
